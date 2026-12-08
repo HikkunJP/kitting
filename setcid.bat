@@ -1,2 +1,2 @@
-cscript //nologo %windir%\system32\slmgr.vbs /atp <Šm”FID>
+cscript //nologo %windir%\system32\slmgr.vbs /atp <ç¢ºèªID>
 start ms-settings:activation
